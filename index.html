@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FileSure - CIN Checker</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>FileSure</h2>
+        <span>Company Intelligence</span>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <p class="tag">INDIAN COMPANY VERIFICATION</p>
+            <h1>CIN & LLPIN Checker</h1>
+            <p>
+                Check company identification numbers and understand
+                their registration details instantly.
+            </p>
+        </section>
+ 
+        <section class="checker">
+            <label for="cinInput">Enter CIN or LLPIN numbers</label>
+
+            <textarea
+                id="cinInput"
+                placeholder="Enter one CIN or LLPIN per line&#10;Example: L17110MH1973PLC019786&#10;AAA-1234"
+            ></textarea>
+
+            <p class="hint">
+                You can check multiple numbers. Enter each number on a new line.
+            </p>
+
+           
+        <div class="buttons">
+            <button id="checkBtn">Check Numbers</button>
+            <button id="sampleBtn" class="sample-btn">Load Sample</button>
+            <button id="clearBtn" class="clear-btn">Clear</button>
+        </div>
+
+        </section>
+
+<section id="summary" class="summary"></section>
+
+<section class="filters">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search CIN or LLPIN..."
+    >
+
+    <select id="filterSelect">
+        <option value="all">All Results</option>
+        <option value="valid">Valid Formats</option>
+        <option value="invalid">Invalid Formats</option>
+    </select>
+</section>
+
+    <section id="results" class="results" aria-live="polite"></section>
+
+
+        <footer>
+            <p>FileSure CIN Checker | Educational project</p>
+            <p>Always verify official company records with MCA.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
